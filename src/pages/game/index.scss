@@ -1,0 +1,7 @@
+.game-page { padding: 20px; min-height: 100vh; background: #1a1a2e; }
+.header { text-align: center; margin-bottom: 20px; }
+.score { color: #fff; font-size: 24px; font-weight: bold; }
+.grid { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.row { display: flex; gap: 2px; }
+.cell { width: 40px; height: 40px; border-radius: 8px; cursor: pointer; transition: transform 0.2s; }
+.cell.selected { transform: scale(1.15); box-shadow: 0 0 12px rgba(255,255,255,0.5); }
